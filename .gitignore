@@ -3,6 +3,18 @@
 .claude/settings.local.json
 .claude/agent-memory-local/
 
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+
+# Build output
+dist/
+
+# Prisma
+backend/prisma/migrations/
+
 # Common generated artifacts
 .coverage/
 coverage/
