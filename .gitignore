@@ -1,5 +1,5 @@
 # Local Claude Code runtime traces and machine-specific settings
-.claude/trace/*.jsonl
+**/.claude/trace/*.jsonl
 .claude/settings.local.json
 .claude/agent-memory-local/
 

@@ -1,0 +1,94 @@
+{
+  "mode": "audit",
+  "notes": [
+    "Default mode is audit because repository code/layout is not yet known.",
+    "After customizing globs for your stack, switch mode to enforce to turn path violations into hook denials.",
+    "Rules apply only to Write/Edit tool calls that expose a file path in hook input."
+  ],
+  "rules": {
+    "requirement-clarifier": {
+      "deny_write_globs": [
+        "src/**",
+        "app/**",
+        "lib/**",
+        "packages/**",
+        "tests/**",
+        "test/**",
+        "e2e/**"
+      ],
+      "reason": "Requirement clarification should write product docs, not implementation or tests."
+    },
+    "system-architect": {
+      "deny_write_globs": [
+        "src/**",
+        "app/**",
+        "lib/**",
+        "packages/**",
+        "tests/**",
+        "test/**",
+        "e2e/**"
+      ],
+      "reason": "Architecture dialogue should write design artifacts, not implementation or tests."
+    },
+    "delivery-lead": {
+      "deny_write_globs": [
+        "src/**",
+        "app/**",
+        "lib/**",
+        "packages/**",
+        "tests/**",
+        "test/**",
+        "e2e/**"
+      ],
+      "reason": "Delivery planning should write plans and task briefs, not implementation or tests."
+    },
+    "backend-developer": {
+      "deny_write_globs": [
+        "tests/**",
+        "test/**",
+        "e2e/**",
+        "playwright/**",
+        "docs/ai/product/**",
+        "docs/ai/architecture/**",
+        "specs/**"
+      ],
+      "reason": "Backend developers implement frozen specs and should not author tests or rewrite frozen product/architecture artifacts."
+    },
+    "frontend-developer": {
+      "deny_write_globs": [
+        "tests/**",
+        "test/**",
+        "e2e/**",
+        "playwright/**",
+        "docs/ai/product/**",
+        "docs/ai/architecture/**",
+        "specs/**"
+      ],
+      "reason": "Frontend developers implement frozen specs and should not author tests or rewrite frozen product/architecture artifacts."
+    },
+    "test-engineer": {
+      "deny_write_globs": [
+        "src/**",
+        "app/**",
+        "lib/**",
+        "packages/**",
+        "docs/ai/product/**",
+        "docs/ai/architecture/**",
+        "specs/**"
+      ],
+      "reason": "Test engineers validate requirements independently and should not modify product code or frozen specs."
+    },
+    "integration-reviewer": {
+      "deny_write_globs": [
+        "src/**",
+        "app/**",
+        "lib/**",
+        "packages/**",
+        "tests/**",
+        "test/**",
+        "e2e/**"
+      ],
+      "reason": "Integration review should produce merge reports and diagnostics, not alter implementation."
+    }
+  }
+}

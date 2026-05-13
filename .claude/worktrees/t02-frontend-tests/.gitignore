@@ -1,0 +1,27 @@
+# Local Claude Code runtime traces and machine-specific settings
+.claude/trace/*.jsonl
+.claude/settings.local.json
+.claude/agent-memory-local/
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+
+# Build output
+dist/
+
+# Prisma
+backend/prisma/migrations/
+
+# Common generated artifacts
+.coverage/
+coverage/
+playwright-report/
+test-results/
+artifacts/test-reports/
+
+# Python hook caches
+__pycache__/
+*.pyc
